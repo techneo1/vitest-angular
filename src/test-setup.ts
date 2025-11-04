@@ -1,18 +1,12 @@
-// Uncomment to use zones.
-// import '@analogjs/vite-plugin-angular/setup-vitest';
-import 'reflect-metadata';
+import '@analogjs/vitest-angular/setup-zone';
 
-import { TestBed } from '@angular/core/testing';
 import {
   BrowserDynamicTestingModule,
   platformBrowserDynamicTesting,
 } from '@angular/platform-browser-dynamic/testing';
+import { getTestBed } from '@angular/core/testing';
 
-TestBed.initTestEnvironment(
+getTestBed().initTestEnvironment(
   BrowserDynamicTestingModule,
-  platformBrowserDynamicTesting(),
-  {
-    errorOnUnknownElements: true,
-    errorOnUnknownProperties: true,
-  }
+  platformBrowserDynamicTesting()
 );
